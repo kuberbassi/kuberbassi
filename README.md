@@ -31,33 +31,33 @@ Names open the live project; public source code is linked beside them.
 
 | Project | What it does |
 | :--- | :--- |
-| <img src="https://raw.githubusercontent.com/kuberbassi/semester/main/frontend/public/favicon-64.png" width="20" height="20" alt="" /> [Semester](https://semester.kuberbassi.com) · [Repo](https://github.com/kuberbassi/semester) | Keeps classes, attendance, and exams in one place. |
-| <img src="https://raw.githubusercontent.com/kuberbassi/trackmark/main/extension/assets/trackmark.svg" width="20" height="20" alt="" /> [Trackmark](https://trackmark.kuberbassi.com) · [Repo](https://github.com/kuberbassi/trackmark) | Sends your YouTube Music plays to Last.fm. |
-| <img src="https://raw.githubusercontent.com/kuberbassi/savewave/main/public/favicon-dark.png" width="20" height="20" alt="" /> [Savewave](https://savewave.kuberbassi.com) · [Repo](https://github.com/kuberbassi/savewave) | Saves public videos and audio on your device. |
-| <img src="https://raw.githubusercontent.com/kuberbassi/controlon/main/site/logo.svg" width="20" height="20" alt="" /> [Controlon](https://controlon.kuberbassi.com) · [Repo](https://github.com/kuberbassi/controlon) | Turns two phones into gamepads for your PC. |
-| <img src="https://raw.githubusercontent.com/kuberbassi/inkscript/main/public/favicon.svg" width="20" height="20" alt="" /> [Inkscript](https://inkscript.kuberbassi.com) · [Repo](https://github.com/kuberbassi/inkscript) | Turns typed notes into handwritten-looking pages. |
-| <img src="https://raw.githubusercontent.com/kuberbassi/ferry/main/web/public/favicon.svg" width="20" height="20" alt="" /> [Ferry](https://ferry.kuberbassi.com) · [Repo](https://github.com/kuberbassi/ferry) | Sends big files directly between people. |
-| <img src="https://raw.githubusercontent.com/kuberbassi/PhaseMiX/main/frontend/public/favicon.svg" width="20" height="20" alt="" /> [PhaseMiX](https://github.com/kuberbassi/PhaseMiX/releases/latest/download/PhaseMiX-Setup.exe) · [Repo](https://github.com/kuberbassi/PhaseMiX) | Brings your PC speakers together and balances their sound. |
-| <img src="https://raw.githubusercontent.com/kuberbassi/compactor/main/public/favicon.svg" width="20" height="20" alt="" /> [Compactor](https://compactor.kuberbassi.com) · [Repo](https://github.com/kuberbassi/compactor) | Shrinks and converts files right in your browser. |
-| <img src="https://raw.githubusercontent.com/kuberbassi/sugandhmaya.com/main/client/public/media/brand/logo-mark.webp" width="20" height="20" alt="" /> [Sugandhmaya](https://www.sugandhmaya.com) · [Repo](https://github.com/kuberbassi/sugandhmaya.com) | An online shop with a simple checkout. |
-| <img src="https://raw.githubusercontent.com/kuberbassi/adhikar-ai/main/client/public/favicon.svg" width="20" height="20" alt="" /> [Adhikar AI](https://adhikar.ai.kuberbassi.com) · [Repo](https://github.com/kuberbassi/adhikar-ai) | Makes legal and government information easier to understand. |
-| <img src="https://raw.githubusercontent.com/kuberbassi/3d-book-codex/main/public/favicon.svg" width="20" height="20" alt="" /> [3D Book Codex](https://kuberbassi.github.io/3d-book-codex/) · [Repo](https://github.com/kuberbassi/3d-book-codex) | A book you can flip through in 3D. |
+| <img src="https://raw.githubusercontent.com/kuberbassi/semester/main/frontend/public/favicon-64.png" width="20" height="20" alt="" /> [Semester](https://semester.kuberbassi.com) · [Repo](https://github.com/kuberbassi/semester) | Offline-first student planner for classes, attendance, and exam results. |
+| <img src="https://raw.githubusercontent.com/kuberbassi/trackmark/main/extension/assets/trackmark.svg" width="20" height="20" alt="" /> [Trackmark](https://trackmark.kuberbassi.com) · [Repo](https://github.com/kuberbassi/trackmark) | Scrobbles desktop YouTube Music plays to Last.fm. |
+| <img src="https://raw.githubusercontent.com/kuberbassi/savewave/main/public/favicon-dark.png" width="20" height="20" alt="" /> [Savewave](https://savewave.kuberbassi.com) · [Repo](https://github.com/kuberbassi/savewave) | Saves public videos and audio locally, with no cloud uploads. |
+| <img src="https://raw.githubusercontent.com/kuberbassi/controlon/main/site/logo.svg" width="20" height="20" alt="" /> [Controlon](https://controlon.kuberbassi.com) · [Repo](https://github.com/kuberbassi/controlon) | Turns Android phones into wireless gamepads for Windows. |
+| <img src="https://raw.githubusercontent.com/kuberbassi/inkscript/main/public/favicon.svg" width="20" height="20" alt="" /> [Inkscript](https://inkscript.kuberbassi.com) · [Repo](https://github.com/kuberbassi/inkscript) | Turns notes and Markdown into handwritten notebook pages. |
+| <img src="https://raw.githubusercontent.com/kuberbassi/ferry/main/web/public/favicon.svg" width="20" height="20" alt="" /> [Ferry](https://ferry.kuberbassi.com) · [Repo](https://github.com/kuberbassi/ferry) | Sends big files directly with peer-to-peer (P2P) transfer and no storage. |
+| <img src="https://raw.githubusercontent.com/kuberbassi/PhaseMiX/main/frontend/public/favicon.svg" width="20" height="20" alt="" /> [PhaseMiX](https://github.com/kuberbassi/PhaseMiX/releases/latest/download/PhaseMiX-Setup.exe) · [Repo](https://github.com/kuberbassi/PhaseMiX) | Syncs PC speakers with per-speaker delay and equalizer controls. |
+| <img src="https://raw.githubusercontent.com/kuberbassi/compactor/main/public/favicon.svg" width="20" height="20" alt="" /> [Compactor](https://compactor.kuberbassi.com) · [Repo](https://github.com/kuberbassi/compactor) | Compresses and converts files privately in your browser. |
+| <img src="https://raw.githubusercontent.com/kuberbassi/sugandhmaya.com/main/client/public/media/brand/logo-mark.webp" width="20" height="20" alt="" /> [Sugandhmaya](https://www.sugandhmaya.com) · [Repo](https://github.com/kuberbassi/sugandhmaya.com) | Online shop for browsing and ordering products. |
+| <img src="https://raw.githubusercontent.com/kuberbassi/adhikar-ai/main/client/public/favicon.svg" width="20" height="20" alt="" /> [Adhikar AI](https://adhikar.ai.kuberbassi.com) · [Repo](https://github.com/kuberbassi/adhikar-ai) | Uses AI to make Indian legal and government information easier to understand. |
+| <img src="https://raw.githubusercontent.com/kuberbassi/3d-book-codex/main/public/favicon.svg" width="20" height="20" alt="" /> [3D Book Codex](https://kuberbassi.github.io/3d-book-codex/) · [Repo](https://github.com/kuberbassi/3d-book-codex) | Interactive 3D page-flip book component for React. |
 
 ### Portfolio sites
 
 | Project | What it does |
 | :--- | :--- |
-| <img src="https://raw.githubusercontent.com/kuberbassi/first-portfolio/main/images/favicon.png" width="20" height="20" alt="" /> [First Portfolio](https://kuberbassi.github.io/first-portfolio/) · [Repo](https://github.com/kuberbassi/first-portfolio) | My first portfolio, with a 3D look and project showcase. |
-| <img src="https://raw.githubusercontent.com/kuberbassi/old-portfolio/main/dev/images/favicon.png" width="20" height="20" alt="" /> [Old Portfolio](https://kuberbassi.github.io/old-portfolio/) · [Repo](https://github.com/kuberbassi/old-portfolio) | My next portfolio after the first one. |
-| <img src="https://raw.githubusercontent.com/kuberbassi/modern-portfolio/main/public/dev-portfolio/images/favicon.png" width="20" height="20" alt="" /> [Modern Portfolio](https://kuberbassi.github.io/modern-portfolio/) · [Repo](https://github.com/kuberbassi/modern-portfolio) | A later portfolio with my developer and music sides. |
-| <img src="https://raw.githubusercontent.com/kuberbassi/kuberbassi-portfolio/main/public/favicon.svg" width="20" height="20" alt="" /> [Latest Portfolio](https://www.kuberbassi.com) · [Repo](https://github.com/kuberbassi/kuberbassi-portfolio) | My current portfolio, with my work, projects, and contact details. |
+| <img src="https://raw.githubusercontent.com/kuberbassi/first-portfolio/main/images/favicon.png" width="20" height="20" alt="" /> [First Portfolio](https://kuberbassi.github.io/first-portfolio/) · [Repo](https://github.com/kuberbassi/first-portfolio) | First portfolio with a 3D hero and project showcase. |
+| <img src="https://raw.githubusercontent.com/kuberbassi/old-portfolio/main/dev/images/favicon.png" width="20" height="20" alt="" /> [Old Portfolio](https://kuberbassi.github.io/old-portfolio/) · [Repo](https://github.com/kuberbassi/old-portfolio) | The next step in my portfolio journey. |
+| <img src="https://raw.githubusercontent.com/kuberbassi/modern-portfolio/main/public/dev-portfolio/images/favicon.png" width="20" height="20" alt="" /> [Modern Portfolio](https://kuberbassi.github.io/modern-portfolio/) · [Repo](https://github.com/kuberbassi/modern-portfolio) | Multi-identity portfolio for my developer and music work. |
+| <img src="https://raw.githubusercontent.com/kuberbassi/kuberbassi-portfolio/main/public/favicon.svg" width="20" height="20" alt="" /> [Latest Portfolio](https://www.kuberbassi.com) · [Repo](https://github.com/kuberbassi/kuberbassi-portfolio) | My current home for projects, work, and contact details. |
 
 ### Private projects
 
 | Project | What it does |
 | :--- | :--- |
-| <img src="https://www.cosmanex.com/favicon-cosmanex.svg" width="20" height="20" alt="" /> [CosmaNeX](https://cosmanex.com) | Space and astronomy learning for students and schools. |
-| <img src="https://indiaonroaming.com/logo.png" width="20" height="20" alt="" /> [IndiaOnRoaming](https://indiaonroaming.com) | Travel bookings for taxis, flights, hotels, and holidays. |
+| <img src="https://www.cosmanex.com/favicon-cosmanex.svg" width="20" height="20" alt="" /> [CosmaNeX](https://cosmanex.com) | Space science and astronomy learning for students and schools. |
+| <img src="https://indiaonroaming.com/logo.png" width="20" height="20" alt="" /> [IndiaOnRoaming](https://indiaonroaming.com) | Book taxis, flights, hotels, and holiday trips across India. |
 
 [Browse all repositories on GitHub →](https://github.com/kuberbassi?tab=repositories)
 
