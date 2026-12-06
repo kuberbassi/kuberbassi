@@ -31,7 +31,8 @@ Names open the live project; public source code is linked beside them.
 
 | Project | What it does |
 | :--- | :--- |
-| <img src="https://raw.githubusercontent.com/kuberbassi/FeatherRPC/main/assets/logo.svg" width="20" height="20" alt="" /> [FeatherRPC](https://github.com/kuberbassi/FeatherRPC/releases) · [Repo](https://github.com/kuberbassi/FeatherRPC) | Lightweight Rust app that shows what you're playing as your Discord status. |
+| <img src="https://raw.githubusercontent.com/kuberbassi/mimora/main/src/assets/mimora-logo.png" width="20" height="20" alt="" /> [Mimora](https://github.com/kuberbassi/mimora/releases) · [Repo](https://github.com/kuberbassi/mimora) | Local-first Windows GIF & reaction picker with a liquid glass UI. No AI, no server. |
+| <img src="https://raw.githubusercontent.com/kuberbassi/FeatherRPC/main/assets/logo.png" width="20" height="20" alt="" /> [FeatherRPC](https://github.com/kuberbassi/FeatherRPC/releases) · [Repo](https://github.com/kuberbassi/FeatherRPC) | Lightweight Rust app that shows what you're playing as your Discord status. |
 | <img src="https://raw.githubusercontent.com/kuberbassi/semester/main/frontend/public/favicon-64.png" width="20" height="20" alt="" /> [Semester](https://semester.kuberbassi.com) · [Repo](https://github.com/kuberbassi/semester) | Offline-first student planner for classes, attendance, and exam results. |
 | <img src="https://raw.githubusercontent.com/kuberbassi/trackmark/main/extension/assets/trackmark.svg" width="20" height="20" alt="" /> [Trackmark](https://trackmark.kuberbassi.com) · [Repo](https://github.com/kuberbassi/trackmark) | Scrobbles desktop YouTube Music plays to Last.fm. |
 | <img src="https://raw.githubusercontent.com/kuberbassi/savewave/main/public/favicon-dark.png" width="20" height="20" alt="" /> [Savewave](https://savewave.kuberbassi.com) · [Repo](https://github.com/kuberbassi/savewave) | Saves public videos and audio locally, with no cloud uploads. |
